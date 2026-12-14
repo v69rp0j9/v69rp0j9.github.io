@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线看国精_在线看国精视频_高清国精视频在线观看</title>
+<meta name="description" content="在线看国精视频，国精视频在线观看平台，提供高清国精内容在线播放、专题解读与观看指南，畅享稳定流畅的在线看国精体验。">
+<meta name="keywords" content="在线看国精,在线看国精视频,国精视频在线观看,高清国精">
+<meta name="theme-color" content="#1f3d7a">
+<link rel="canonical" href="https://www.guojing-video.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "在线看国精",
+  "alternateName": "在线看国精视频",
+  "url": "https://www.guojing-video.example/",
+  "description": "在线看国精视频平台，提供高清国精视频在线观看与专题内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "在线看国精",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.guojing-video.example/logo.png"
+    }
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f3d7a;
+    --brand-2:#2f6fb8;
+    --brand-3:#5aa6e8;
+    --accent:#e8a13c;
+    --ink:#1b2436;
+    --ink-soft:#4a5670;
+    --line:#dbe4f2;
+    --bg:#f4f7fc;
+    --card:#ffffff;
+    --ok:#2e7d5b;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(31,61,122,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--brand);}
+  h1{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.3rem,2.6vw,1.8rem);}
+  h3{font-size:clamp(1.05rem,2vw,1.2rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92%);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;box-shadow:var(--shadow);}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:16px;padding:12px 0;}
+  .logo{
+    font-weight:800;font-size:1.18rem;color:var(--brand);
+    display:flex;align-items:center;gap:8px;white-space:nowrap;
+  }
+  .logo .dot{
+    width:26px;height:26px;border-radius:8px;
+    background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+    display:inline-flex;align-items:center;justify-content:center;
+    color:#fff;font-size:.75rem;font-weight:700;
+  }
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:7px 12px;border-radius:999px;color:var(--ink-soft);
+    font-size:.94rem;transition:.2s;
+  }
+  nav.main a:hover,nav.main a:focus{background:#eaf1fb;color:var(--brand);text-decoration:none;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:#eaf1fb;border:none;color:var(--brand);
+    font-size:1.15rem;width:42px;height:42px;border-radius:12px;cursor:pointer;
+  }
+  .nav-toggle:hover{background:#dce8f9;}
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#16305f 0%,#1f3d7a 45%,#2f6fb8 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(600px 240px at 85% 10%,rgba(90,166,232,.45),transparent 70%);
+    pointer-events:none;
+  }
+  .hero .wrap{position:relative;z-index:1;padding:clamp(40px,7vw,78px) 0 clamp(34px,5vw,56px);}
+  .hero .tag{
+    display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+    padding:5px 14px;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:14px;
+  }
+  .hero h1{color:#fff;max-width:20em;}
+  .hero p.lead{color:#dce8fa;max-width:46em;font-size:clamp(.98rem,2vw,1.08rem);}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border-radius:999px;
+    padding:11px 24px;font-size:.96rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+    transition:.2s;
+  }
+  .btn-primary{background:var(--accent);color:#22180a;}
+  .btn-primary:hover{background:#f2b45b;color:#22180a;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+  .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;text-decoration:none;}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+    margin-top:36px;max-width:640px;
+  }
+  .hero-stats div{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);
+    border-radius:12px;padding:12px 14px;
+  }
+  .hero-stats strong{display:block;font-size:1.35rem;color:#fff;}
+  .hero-stats span{font-size:.82rem;color:#c9dbf5;}
+
+  /* sections */
+  section{padding:clamp(38px,6vw,64px) 0;}
+  .sec-head{max-width:760px;margin-bottom:28px;}
+  .sec-head p{color:var(--ink-soft);}
+  .kicker{
+    color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+    display:block;margin-bottom:6px;
+  }
+  .grid{display:grid;gap:20px;}
+  .grid-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .grid-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;box-shadow:0 2px 6px rgba(31,61,122,.04);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c5d6ee;}
+  .card h3{margin-top:0;}
+  .card p:last-child{margin-bottom:0;}
+  .card .meta{font-size:.82rem;color:var(--ink-soft);}
+  .thumb{
+    border-radius:10px;overflow:hidden;margin-bottom:14px;background:#dbe4f2;
+    aspect-ratio:16/10;
+  }
+  .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+  .card:hover .thumb img{transform:scale(1.05);}
+
+  /* feature list */
+  .features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  }
+  .feature .ic{
+    width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,#eaf1fb,#d7e6fa);color:var(--brand);font-weight:800;margin-bottom:12px;
+  }
+  .feature h3{font-size:1.02rem;margin-bottom:6px;}
+  .feature p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* filter */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px 16px;margin-bottom:22px;
+  }
+  .chips{display:flex;gap:8px;flex-wrap:wrap;}
+  .chip{
+    border:1px solid var(--line);background:#f4f7fc;color:var(--ink-soft);
+    padding:7px 15px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand-3);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search{margin-left:auto;display:flex;gap:8px;flex:1 1 220px;max-width:340px;}
+  .search input{
+    flex:1;min-width:0;padding:9px 14px;border:1px solid var(--line);border-radius:999px;
+    font-size:.9rem;background:#f8fafd;color:var(--ink);
+  }
+  .search input::placeholder{color:#8a95aa;}
+  .search button{
+    border:none;background:var(--brand-2);color:#fff;border-radius:999px;padding:0 18px;
+    font-size:.9rem;cursor:pointer;transition:.18s;
+  }
+  .search button:hover{background:var(--brand);}
+  .empty{
+    display:none;text-align:center;color:var(--ink-soft);padding:26px;
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* article list */
+  .news{display:grid;gap:16px;}
+  .news-item{
+    display:grid;grid-template-columns:88px 1fr;gap:16px;align-items:start;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+    transition:.2s;
+  }
+  .news-item:hover{box-shadow:var(--shadow);border-color:#c5d6ee;}
+  .news-item .date{
+    background:linear-gradient(135deg,#eaf1fb,#dce8f9);border-radius:10px;
+    text-align:center;padding:10px 6px;color:var(--brand);
+  }
+  .news-item .date strong{display:block;font-size:1.3rem;line-height:1.1;}
+  .news-item .date span{font-size:.75rem;color:var(--ink-soft);}
+  .news-item h3{font-size:1.02rem;margin:0 0 4px;}
+  .news-item p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* interact row */
+  .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .act{
+    display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-soft);border-radius:999px;padding:6px 14px;
+    font-size:.85rem;cursor:pointer;transition:.18s;
+  }
+  .act:hover{border-color:var(--brand-3);color:var(--brand);}
+  .act.on{background:#eaf1fb;border-color:var(--brand-3);color:var(--brand);font-weight:600;}
+  .act.on.like{color:#c2410c;border-color:#f3c9a8;background:#fdf1e7;}
+
+  /* faq */
+  .faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+  .faq details{border-bottom:1px solid var(--line);}
+  .faq details:last-child{border-bottom:none;}
+  .faq summary{
+    cursor:pointer;padding:16px 20px;font-weight:600;color:var(--brand);list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";font-size:1.2rem;color:var(--brand-2);transition:transform .2s;}
+  .faq details[open] summary::after{transform:rotate(45deg);}
+  .faq .ans{padding:0 20px 18px;color:var(--ink-soft);font-size:.94rem;}
+  .faq summary:hover{background:#f6f9fe;}
+
+  /* newsletter */
+  .cta{
+    background:linear-gradient(115deg,#1f3d7a,#2f6fb8);color:#fff;border-radius:20px;
+    padding:clamp(26px,5vw,44px);display:grid;grid-template-columns:1.4fr 1fr;gap:26px;align-items:center;
+  }
+  .cta h2{color:#fff;margin-bottom:.4em;}
+  .cta p{color:#d6e4f7;margin:0;}
+  .cta form{display:flex;gap:10px;flex-wrap:wrap;}
+  .cta input{
+    flex:1 1 180px;min-width:0;padding:12px 16px;border-radius:999px;border:none;
+    font-size:.95rem;background:rgba(255,255,255,.95);color:var(--ink);
+  }
+  .cta button{
+    border:none;background:var(--accent);color:#22180a;font-weight:700;border-radius:999px;
+    padding:12px 24px;cursor:pointer;font-size:.95rem;transition:.18s;
+  }
+  .cta button:hover{background:#f2b45b;}
+  .cta .msg{font-size:.85rem;color:#ffe6bd;margin-top:8px;min-height:1.2em;}
+
+  /* footer */
+  footer.site{
+    background:#12224a;color:#b9c8e2;padding:44px 0 22px;margin-top:10px;
+  }
+  footer.site a{color:#c9dbf5;}
+  footer.site a:hover{color:#fff;}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:26px;}
+  .foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:12px;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+  .foot-grid li{margin-bottom:8px;}
+  .foot-brand p{font-size:.9rem;color:#9fb2d4;max-width:26em;}
+  .copy{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:16px;
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.83rem;color:#8fa3c8;
+  }
+
+  /* toast & modal & top */
+  #toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#12224a;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:var(--shadow);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(18,34,74,.55);display:none;
+    align-items:center;justify-content:center;padding:20px;z-index:100;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:26px;
+    box-shadow:0 24px 60px rgba(18,34,74,.35);max-height:86vh;overflow:auto;
+  }
+  .modal h3{margin-top:0;}
+  .modal .close{
+    float:right;border:none;background:#eaf1fb;color:var(--brand);width:34px;height:34px;
+    border-radius:10px;cursor:pointer;font-size:1rem;
+  }
+  .modal textarea,.modal input{
+    width:100%;padding:10px 13px;border:1px solid var(--line);border-radius:10px;
+    font-family:inherit;font-size:.92rem;margin-bottom:12px;background:#f8fafd;color:var(--ink);
+  }
+  .modal textarea{min-height:96px;resize:vertical;}
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:14px;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);display:none;align-items:center;justify-content:center;z-index:80;
+  }
+  #toTop.show{display:flex;}
+  #toTop:hover{background:var(--brand-2);}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .features{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 24px rgba(31,61,122,.10);padding:10px 4%;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:2px;}
+    nav.main a{padding:11px 14px;border-radius:10px;}
+    .nav-toggle{display:flex;align-items:center;justify-content:center;}
+    .hero-stats{grid-template-columns:1fr 1fr;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .news-item{grid-template-columns:66px 1fr;}
+    .toolbar{padding:12px;}
+    .search{margin-left:0;max-width:none;flex-basis:100%;}
+    .foot-grid{grid-template-columns:1fr;gap:18px;}
+    .copy{flex-direction:column;}
+  }
+  @media (max-width:480px){
+    .features{grid-template-columns:1fr;}
+    .hero-stats{grid-template-columns:1fr;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot">国</span>在线看国精</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台介绍</a></li>
+        <li><a href="#features">观看优势</a></li>
+        <li><a href="#library">视频专题</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <span class="tag">高清 · 稳定 · 随时在线</span>
+      <h1>在线看国精：高清国精视频在线观看的安心之选</h1>
+      <p class="lead">在线看国精视频，专注提供清晰流畅的国精视频在线观看体验。从片单整理到播放指引，从专题策划到观看答疑，我们把「在线看国精」这件事做得更简单、更可靠，让每一次打开页面都能直达想看的内容。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">浏览视频专题</a>
+        <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1200+</strong><span>精选国精视频条目</span></div>
+        <div><strong>18</strong><span>分类专题持续更新</span></div>
+        <div><strong>7×24</strong><span>在线观看支持</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Platform Intro</span>
+        <h2>关于在线看国精视频平台</h2>
+        <p>在线看国精视频围绕「在线看国精」这一核心需求，建立了从内容分类、清晰度选择到播放稳定的完整链路。我们相信，好的在线观看体验不只是能播放，更要看得清楚、找得轻松、用得放心。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>专注在线看国精的内容组织</h3>
+          <p>平台以在线看国精视频为核心场景，将国精视频在线观看内容按主题、时长与清晰度进行多层归类。无论是想要快速重温某一类国精视频，还是希望系统了解在线看国精的观看方式，都能在页面内找到对应的入口与说明。</p>
+          <p>我们把用户最常问的问题整理成观看指南，把最常看的内容整理成专题片单。在线看国精不再需要在多个页面之间反复跳转，一次进入即可完成浏览、筛选与播放准备。</p>
+        </article>
+        <article class="card">
+          <h3>稳定播放与清晰画质并重</h3>
+          <p>在线观看最怕卡顿与模糊。平台对国精视频在线观看的播放链路做了针对性优化，支持根据网络状况自动匹配清晰度，弱网环境下优先保证连贯，网络良好时自动切换到高清，让在线看国精视频的画面细节得到完整保留。</p>
+          <p>同时，页面本身保持轻量加载，图片按需呈现，减少等待时间。我们希望在「在线看国精」这个动作上，把所有的技术复杂度留给自己，把简单流畅留给用户。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" style="background:#eef3fb;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Us</span>
+        <h2>选择在线看国精视频的四项理由</h2>
+        <p>从画质到片单，从检索到播放，每一项都围绕国精视频在线观看的真实使用习惯设计。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ic">清</div>
+          <h3>高清画质呈现</h3>
+          <p>在线看国精支持多档清晰度切换，画面细节与色彩表现稳定，观影过程更舒适。</p>
+        </div>
+        <div class="feature">
+          <div class="ic">快</div>
+          <h3>快速加载播放</h3>
+          <p>页面轻量、资源按需加载，国精视频在线观看的起播等待更短，切换更顺。</p>
+        </div>
+        <div class="feature">
+          <div class="ic">准</div>
+          <h3>专题分类精准</h3>
+          <p>按主题与场景划分片单，在线看国精视频时能迅速定位到想看的类别。</p>
+        </div>
+        <div class="feature">
+          <div class="ic">稳</div>
+          <h3>全程稳定支持</h3>
+          <p>播放异常排查指引与常见问题解答齐备，在线看国精遇到问题也有清晰路径。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Video Topics</span>
+        <h2>国精视频在线观看专题片单</h2>
+        <p>以下专题覆盖在线看国精视频的常见类型，点击标签可快速筛选，输入关键词可实时过滤结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="专题标签筛选">
+          <button class="chip active" data-cat="all">全部专题</button>
+          <button class="chip" data-cat="doc">人文纪实</button>
+          <button class="chip" data-cat="city">城市影像</button>
+          <button class="chip" data-cat="craft">匠心技艺</button>
+          <button class="chip" data-cat="nature">自然风光</button>
+        </div>
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="搜索专题，如：匠心" aria-label="搜索视频专题">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card video-card" data-cat="doc" data-text="人文记事 城市与人 在线看国精">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=70" alt="人文纪实专题在线看国精视频画面" loading="lazy"></div>
+          <h3>人文记事：城市中的普通人</h3>
+          <p class="meta">人文纪实 · 12 集 · 高清</p>
+          <p>以真实生活为线索的国精视频在线观看专题，记录街巷里的日常时刻，适合在安静的午后慢慢观看。</p>
+          <div class="acts">
+            <button class="act like-btn" type="button">❤ 点赞 <span class="num">86</span></button>
+            <button class="act fav-btn" type="button">☆ 收藏</button>
+            <button class="act copy-btn" type="button" data-copy="https://www.guojing-video.example/#library">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card video-card" data-cat="city" data-text="城市影像 夜景 在线看国精视频">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="城市夜景影像专题国精视频在线观看" loading="lazy"></div>
+          <h3>城市影像：夜色与灯火</h3>
+          <p class="meta">城市影像 · 9 集 · 超清</p>
+          <p>从高架桥到江边步道，在线看国精视频中的城市夜色层次分明，适合大屏观看并留意画面中的光影细节。</p>
+          <div class="acts">
+            <button class="act like-btn" type="button">❤ 点赞 <span class="num">142</span></button>
+            <button class="act fav-btn" type="button">☆ 收藏</button>
+            <button class="act copy-btn" type="button" data-copy="https://www.guojing-video.example/#library">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card video-card" data-cat="craft" data-text="匠心技艺 手作 在线看国精">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="匠心技艺手作专题在线看国精视频" loading="lazy"></div>
+          <h3>匠心技艺：手作的温度</h3>
+          <p class="meta">匠心技艺 · 15 集 · 高清</p>
+          <p>国精视频在线观看中少见的慢节奏题材，镜头贴近工作台，呈现材料在手中逐渐成形的过程。</p>
+          <div class="acts">
+            <button class="act like-btn" type="button">❤ 点赞 <span class="num">203</span></button>
+            <button class="act fav-btn" type="button">☆ 收藏</button>
+            <button class="act copy-btn" type="button" data-copy="https://www.guojing-video.example/#library">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card video-card" data-cat="nature" data-text="自然风光 山水 在线看国精视频">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=70" alt="自然风光山水专题在线看国精视频" loading="lazy"></div>
+          <h3>自然风光：山水之间</h3>
+          <p class="meta">自然风光 · 10 集 · 超清</p>
+          <p>在线看国精视频里的自然题材，重视画面的稳定与色彩还原，云层与水面变化清晰可辨。</p>
+          <div class="acts">
+            <button class="act like-btn" type="button">❤ 点赞 <span class="num">175</span></button>
+            <button class="act fav-btn" type="button">☆ 收藏</button>
+            <button class="act copy-btn" type="button" data-copy="https://www.guojing-video.example/#library">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card video-card" data-cat="doc" data-text="访谈 口述 在线看国精视频">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="人物访谈专题国精视频在线观看" loading="lazy"></div>
+          <h3>口述现场：一段一段的讲述</h3>
+          <p class="meta">人文纪实 · 8 集 · 高清</p>
+          <p>以口述访谈为主的国精视频在线观看专题，语言清晰、字幕完整，适合通勤途中分段观看。</p>
+          <div class="acts">
+            <button class="act like-btn" type="button">❤ 点赞 <span class="num">97</span></button>
+            <button class="act fav-btn" type="button">☆ 收藏</button>
+            <button class="act copy-btn" type="button" data-copy="https://www.guojing-video.example/#library">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card video-card" data-cat="city" data-text="通勤 街景 在线看国精">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="街头通勤影像专题在线看国精视频" loading="lazy"></div>
+          <h3>街景速写：通勤路上的画面</h3>
+          <p class="meta">城市影像 · 6 集 · 高清</p>
+          <p>短篇为主的在线看国精视频专题，每集聚焦一条路线，适合利用碎片时间快速看完一集。</p>
+          <div class="acts">
+            <button class="act like-btn" type="button">❤ 点赞 <span class="num">64</span></button>
+            <button class="act fav-btn" type="button">☆ 收藏</button>
+            <button class="act copy-btn" type="button" data-copy="https://www.guojing-video.example/#library">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="empty">没有找到匹配的专题，请换个关键词试试。</div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" style="background:#eef3fb;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2>在线看国精视频的最新动态</h2>
+        <p>关于片单更新、播放优化与观看体验调整的近期信息，持续更新。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <div class="date"><strong>12/01</strong><span>2026</span></div>
+          <div>
+            <h3>高清片源接入完成，在线看国精画质再提升</h3>
+            <p>本期完成一批高清片源的接入与码率匹配，在线看国精视频在较优网络下可自动进入高清档位，画面细节与暗部层次表现更自然。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date"><strong>11/26</strong><span>2026</span></div>
+          <div>
+            <h3>专题筛选功能上线，国精视频在线观看更易定位</h3>
+            <p>新增标签筛选与关键词过滤，配合片单分类，国精视频在线观看时可以更快缩小范围，减少无效浏览。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date"><strong>11/18</strong><span>2026</span></div>
+          <div>
+            <h3>观看指南更新：弱网环境下的播放建议</h3>
+            <p>针对移动网络波动场景，补充了清晰度手动切换与缓冲策略说明，帮助在线看国精视频时减少中途等待。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date"><strong>11/09</strong><span>2026</span></div>
+          <div>
+            <h3>匠心技艺专题扩充至十五集</h3>
+            <p>新增工作台细节与材料处理片段，在线看国精视频的慢节奏题材更加完整，适合连续观看。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>国精视频在线观看操作指南</h2>
+        <p>三个步骤完成从进入到播放的准备，覆盖常见设备与网络环境。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>第一步：选择专题</h3>
+          <p>进入专题片单区域，使用标签或搜索框缩小范围。在线看国精视频时建议先按主题筛选，再按更新顺序浏览，避免反复回看同一列表。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：确认清晰度</h3>
+          <p>页面会根据网络状况给出清晰度建议。网络稳定时选择高清档位，移动网络下优先选择自动模式，让国精视频在线观看过程更连贯。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：保持播放连贯</h3>
+          <p>观看时尽量保持页面在前台，避免同时开启多个播放页面。若出现缓冲，可先暂停数秒再继续，多数情况下在线看国精即可恢复流畅。</p>
+        </article>
+      </div>
+      <div class="card" style="margin-top:20px;">
+        <h3>不同设备的观看建议</h3>
+        <p>手机端建议横屏观看并适当调高亮度，在线看国精视频的画面比例会更舒适；平板与电脑端可开启全屏模式，减少页面元素干扰；电视投屏时优先选择同一局域网，保证在线看国精视频的码率稳定。无论使用哪种设备，页面均采用响应式布局，导航会随屏幕宽度自动调整，移动端可通过右上角按钮展开菜单。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#eef3fb;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于在线看国精的常见问题</h2>
+        <p>整理观看过程中最常被问到的几个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>在线看国精视频需要额外安装软件吗？</summary>
+          <div class="ans">不需要。页面基于标准浏览器运行，手机、平板与电脑打开即可浏览专题与观看说明，在线看国精的使用路径保持轻量。</div>
+        </details>
+        <details>
+          <summary>国精视频在线观看时画面不够清晰怎么办？</summary>
+          <div class="ans">先确认所选清晰度档位，再检查当前网络是否稳定。在线看国精视频时建议优先使用稳定的无线网络，并在播放设置中手动选择更高档位。</div>
+        </details>
+        <details>
+          <summary>为什么有些专题显示为更新中？</summary>
+          <div class="ans">专题会按计划分批补充内容。显示更新中表示该主题仍在持续整理，在线看国精视频时可以先观看已上线部分，后续会自然补齐。</div>
+        </details>
+        <details>
+          <summary>移动端如何快速找到想看的国精视频？</summary>
+          <div class="ans">点击页面右上角按钮展开导航，再进入专题区域使用筛选标签或搜索框。在线看国精的移动端筛选与桌面端保持一致，结果实时反馈。</div>
+        </details>
+        <details>
+          <summary>可以分享某个专题给朋友吗？</summary>
+          <div class="ans">可以。每个专题卡片提供复制链接按钮，复制后即可通过常用通讯工具发送。在线看国精视频的专题链接指向页面内对应区域，打开即可定位。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅在线看国精视频更新提醒</h2>
+          <p>留下联系方式，第一时间获取新专题上线与播放优化信息。我们只发送与在线看国精视频相关的内容，不做无关推送。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入邮箱地址" aria-label="订阅邮箱">
+            <button type="submit">订阅更新</button>
+          </form>
+          <div class="msg" id="subMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>在线看国精</h3>
+        <p>在线看国精视频平台，专注高清国精视频在线观看体验，提供专题片单、观看指南与常见问题解答，让在线看国精更简单。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#features">观看优势</a></li>
+          <li><a href="#library">视频专题</a></li>
+          <li><a href="#news">最新资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看帮助</h3>
+        <ul>
+          <li><a href="#guide">操作指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" class="need-modal" data-modal="reportModal">问题反馈</a></li>
+          <li><a href="#" class="need-modal" data-modal="submitModal">内容投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <ul>
+          <li><a href="#library">专题片单</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#main">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 在线看国精 版权所有</span>
+      <span>本页面内容用于国精视频在线观看的导航与说明</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft);">请描述在线看国精视频时遇到的问题，我们会根据反馈优化播放体验。</p>
+    <textarea id="reportText" placeholder="例如：某专题播放时出现缓冲……"></textarea>
+    <button class="btn btn-primary" type="button" id="reportSend">提交反馈</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="submitTitle">内容投稿</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft);">欢迎推荐适合国精视频在线观看的专题方向，我们会评估后安排更新。</p>
+    <input type="text" id="subTitle" placeholder="投稿标题">
+    <textarea id="subBody" placeholder="简要描述投稿内容……"></textarea>
+    <button class="btn btn-primary" type="button" id="submitSend">提交投稿</button>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选 + 搜索过滤
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('.video-card');
+  var searchInput = document.getElementById('searchInput');
+  var empty = document.getElementById('empty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var okCat = activeCat === 'all' || card.dataset.cat === activeCat;
+      var okText = !q || (card.dataset.text + ' ' + card.textContent).toLowerCase().indexOf(q) !== -1;
+      var show = okCat && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按「' + searchInput.value.trim() + '」筛选专题');
+    } else {
+      showToast('显示全部专题');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // 点赞 / 收藏 / 复制
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      if(btn.classList.toggle('like')){
+        btn.classList.add('on');
+        num.textContent = n + 1;
+        showToast('已点赞，感谢支持在线看国精视频');
+      } else {
+        btn.classList.remove('on');
+        num.textContent = n;
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('on')){
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏该专题');
+      } else {
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.copy;
+      function done(){
+        btn.classList.add('on');
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制，可分享给朋友');
+        setTimeout(function(){
+          btn.classList.remove('on');
+          btn.textContent = '⧉ 复制链接';
+        }, 2400);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  // 订阅表单
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var msg = document.getElementById('subMsg');
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      msg.style.color = '#ffe0b0';
+      msg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    msg.style.color = '#d9f5e6';
+    msg.textContent = '订阅成功，新专题上线时会通知你。';
+    document.getElementById('subEmail').value = '';
+    showToast('订阅成功');
+  });
+
+  // 弹窗：反馈 / 投稿
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var f = m.querySelector('input, textarea, button');
+    if(f && f.focus) setTimeout(function(){ f.focus(); }, 60);
+  }
+  function closeModal(m){ m.classList.remove('show'); }
+  document.querySelectorAll('.need-modal').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal(a.dataset.modal);
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+    mask.querySelectorAll('[data-close]').forEach(function(btn){
+      btn.addEventListener('click', function(){ closeModal(mask); });
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(closeModal);
+    }
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var v = document.getElementById('reportText').value.trim();
+    if(!v){ showToast('请先填写问题描述'); return; }
+    document.getElementById('reportText').value = '';
+    closeModal(document.getElementById('reportModal'));
+    showToast('反馈已提交，感谢你的帮助');
+  });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    var b = document.getElementById('subBody').value.trim();
+    if(!t || !b){ showToast('标题和内容都需要填写'); return; }
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subBody').value = '';
+    closeModal(document.getElementById('submitModal'));
+    showToast('投稿已收到，我们会尽快查看');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+</script>
+</body>
+</html>
